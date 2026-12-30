@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Local runtime data and generated files
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.github/modernize/.runtime/
